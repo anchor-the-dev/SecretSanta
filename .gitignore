@@ -1,0 +1,5 @@
+session.db
+__pycache__
+.env
+__pycache__/*
+people.jsonl
